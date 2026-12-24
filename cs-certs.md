@@ -126,12 +126,6 @@ Official site: <https://cloudsecurityalliance.org/education/>
 |---|---|---|
 | [Certified Wireless Security Professional (CWSP)](https://www.cwnp.com/certifications/cwsp) | Mid | Current exam is CWSP-208 |
 
-## Think Secure
-
-| Certification | Level | Notes |
-|---|---|---|
-| Organizational Systems Security Analyst (OSSA) | Mid | Availability not confirmed (December 2026); [check with ThinkSECURE](https://www.securitystartshere.org/) |
-
 ## Retired
 
 Existing holders may still list these, but they are closed to new candidates.
