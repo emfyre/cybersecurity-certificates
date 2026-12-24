@@ -1,66 +1,48 @@
+# Cybersecurity Resources
 
-Cybersecurity Resources
+For cybersecurity professionals and enthusiasts. *Last reviewed: December 2026.*
 
-For cybersecurity professionals and enthusiasts
+## Cyber Security Certifications List
 
-Cyber Security Certifications List
+- [List of useful certifications to build up a cyber security career](cs-certs.md)
 
-    List of useful certifications to build up cyber security career:
-        cyber-security-certifications
+## Reading – News, Blogs, Journals
 
-Reading – News, Blogs, Journals
+- <https://www.csoonline.com/>
+- <https://www.bleepingcomputer.com/>
+- <https://www.darkreading.com/>
+- <https://thehackernews.com/>
+- <https://www.schneier.com/>
+- <https://krebsonsecurity.com/>
+- <https://www.mdpi.com/journal/jcp>
 
-    https://www.csoonline.com/
-    https://www.bleepingcomputer.com/
-    https://www.darkreading.com/
-    https://thehackernews.com/
-    https://www.schneier.com/
-    https://krebsonsecurity.com/
-    https://www.mdpi.com/journal/jcp
+## Cyber Security Training (free or low cost learning)
 
-Cyber Security Training (free or low cost learning)
+- [GCA Cyber Basics for Small Businesses](https://gcatoolkit.org/cyber-basics-for-small-businesses-training/) – slides and recorded webinars from 2021
+- [Blue Team Labs Online](https://blueteamlabs.online/) – cyber defence and security operations labs
+- [TryHackMe](https://tryhackme.com/) – short, gamified real-world labs for complete beginners and seasoned hackers, incorporating guides and challenges to cater for different learning styles
+- [pwn.college](https://pwn.college) – first-stage education platform for students (and other interested parties) to learn about, and practise, core cybersecurity concepts hands-on
+- [PortSwigger Web Security Academy](https://portswigger.net/web-security) – web security courses from the makers of Burp Suite
+- [Hack The Box](https://www.hackthebox.com/) – online cyber security training platform
+- [Hacker101](https://www.hacker101.com/) – free class for web security
 
-    Cyber security basic training for Small Business:
-        https://gcatoolkit.org/cyber-basics-for-small-businesses-training/
-    Blue team labs on cyber defence & security operations:
-        https://blueteamlabs.online/
-    TryHackMe is an online platform that teaches cyber security through short, gamified real-world labs. We have content for both complete beginners and seasoned hackers, encorporating guides and challenges to cater for different learning styles.:
-        https://tryhackme.com/
-    pwn.college is a first-stage education platform for students (and other interested parties) to learn about, and practice, core cybersecurity concepts in a hands-on fashion:
-        https://pwn.college
-    Portswigger (Burp Suite) web security courses:
-        https://portswigger.net/web-security
-    Cyber security penetration testing:
-        INE Penetration Testing Student (Free student pass here)
-    Hack The Box is a massive, online cyber security training platform
-        https://www.hackthebox.eu/
-    Hacker 101 – Hacker101 is a free class for web security
-        https://www.hacker101.com/
+## Cloud Security Focus Topics
 
-Cloud Security Focus Topics
+- SANS Cloud Security Talks – SANS Cloud Security on YouTube
+- Microsoft SC-500 (Cloud and AI Security Engineer Associate) – replaced AZ-500, which retired on 31 August 2026. Older AZ-500 videos do not match the current exam.
 
-    SANS Cloud Security Talks
-        SANS Cloud Security on YouTube
-    Microsoft Azure Security Technologies – For AZ500 exam
-        AZ500 learning by Mark Grimes on YouTube
+## Cyber Security Toolkits
 
-Cyber Security Toolkits
+- [Nmap](https://nmap.org/) – network security scanner
+- [Shodan](https://www.shodan.io/) – search engine for Internet-connected devices, online asset discovery
+- [Kali Linux](https://www.kali.org/) – penetration testing distribution
+- [SANS SIFT Workstation](https://www.sans.org/tools/sift-workstation/) – digital forensics workstation
 
-    Nmap – network security scanner
-        https://nmap.org/
-    Shodan – search engine for Internet-connected devices, online asset discovery
-        https://www.shodan.io/
-    KALI Linux – penetration testing distribution
-        https://www.kali.org/
-    SANS SIFT Workstation – digital forensics workstation
-        https://www.sans.org/tools/sift-workstation/
+## Cyber Security Playbook
 
-Cyber Security Playbook
+- [ISECOM Open Source Cybersecurity Playbook (PDF)](https://www.isecom.org/cybersecurityplaybook.pdf)
 
-    Simple Defence Playbook
-        https://www.isecom.org/Playbook.pdf
+## Privacy OS
 
-Privacy OS
-
-    BES OS: https://www.qubes-os.org/
-    Tails OS: https://tails.boum.org/
+- [Qubes OS](https://www.qubes-os.org/)
+- [Tails](https://tails.net/)
